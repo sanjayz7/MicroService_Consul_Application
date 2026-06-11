@@ -1,4 +1,4 @@
-terraform {
+git ls-remote originterraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
